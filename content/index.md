@@ -8,24 +8,25 @@ layout: home
 
 # Olivier Patry
 
-Engineering Manager, Technical lead, Senior software engineer (Mobile/Android)
+Android Tech Lead & Engineering Manager
 {: .subtitle}
 
 ## Summary
-Engineering Manager & Technical lead with 16 years of experience, including 10 years leading mobile development teams. Proven track record in delivering high-quality software, and fostering team growth. Expertise in Android development, domain and business logic integration, and release management.
+Android Tech Lead and Engineering Manager with 17 years of experience, including 10 leading teams. Currently at BNP Paribas, directly leading 8 Android developers and driving AI adoption. Expertise in Android, clean architecture, release management and agentic engineering.
 
 See my [resume](<%= @items['/resume.*'].path %>).
 {: .metadata}
 
 ## Projects
 <div class="project-cards">
-<%= project_card('bnpp', 'Mes Comptes / Hello Bank!', 'March 2025 — Present') %>
+<%= project_card('bnpp', 'Mes Comptes / Hello Bank!', '2025 — Present') %>
+<%= project_card('android-resume-app', 'Olivier Patry: Resume & Lab', '2018 — Present') %>
+<%= project_card('h2go', 'H₂Go!', 'June 2025 — Present') %>
 <%= project_card('nafix', 'Nafix', 'January 2026 — Present') %>
 <%= project_card('taskfolio', 'Taskfolio', 'September 2024 — Present') %>
 <%= project_card('mybookshelf', 'My bookshelf', 'May 2024 — Present') %>
 <%= project_card('nebo', 'MyScript Nebo', 'January 2015 — September 2024') %>
 <%= project_card('calculator', 'MyScript Calculator', 'August 2017 — January 2019') %>
-<%= project_card('stanza', 'Concept Stanza — Dell Innovation | Singapore', 'August 2021 — January 2022') %>
 </div>
 
 <div class="special-links" style="text-align: center; margin-top: 30px;" markdown="1">

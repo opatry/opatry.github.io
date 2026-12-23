@@ -5,65 +5,52 @@ title: Privacy Policy Resume App
 
 # Privacy Policy
 
-Olivier Patry built the Resume App app as a Free app. This SERVICE is provided by Olivier Patry at no cost and is intended for use as is.
+Olivier Patry built the Resume & Lab app ("the App") as a free app. This service is provided by Olivier Patry at no cost and is intended for use as is. The App is open source, and its code is available on [GitHub](https://github.com/opatry/android-resume-app).
 
-This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
+The App has no account, no advertising, and no analytics. It does not ask you for personal information, and it does not collect any.
 
-If you choose to use my Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that I collect is used for providing and improving the Service. I will not use or share your information with anyone except as described in this Privacy Policy.
+## Information the App Handles
 
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which are accessible at Resume App unless otherwise defined in this Privacy Policy.
+The App downloads my resume and the images it shows (my photo and project illustrations) from the internet. The resume is published on [JSON Resume](https://jsonresume.org/@opatry). Like any web request, these downloads reveal your IP address and the time of the request to the servers that host them. The App does not send them anything about you.
 
-## Information Collection and Use
+Once downloaded, the resume is kept on your device so that it can be read offline. It is removed when you uninstall the App.
 
-For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information. The information that I request will be retained on your device and is not collected by me in any way.
+## Crash Reports
 
-The app does use third-party services that may collect information used to identify you.
+Published versions of the App use Google Firebase Crashlytics to report crashes, so that I can fix them. A crash report may include the stack trace of the error, the App version, the device model, the Android version, and an identifier of the installation. Crash reports do not include the content of the resume. Crashlytics is turned off in debug builds. Google's handling of this data is described in the [Firebase privacy and security documentation](https://firebase.google.com/support/privacy).
 
-Link to the privacy policy of third-party service providers used by the app
+## Third-Party Services
 
-*   [Google Play Services](https://www.google.com/policies/privacy/)
+The App uses the following third-party services:
 
-## Log Data
+*   [Google Firebase Crashlytics](https://firebase.google.com/products/crashlytics), for crash reports;
+*   [JSON Resume](https://jsonresume.org), which hosts the resume;
+*   [Google Play services](https://www.google.com/policies/privacy/), provided by your device.
 
-I want to inform you that whenever you use my Service, in a case of an error in the app I collect data and information (through third-party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing my Service, the time and date of your use of the Service, and other statistics.
+These services process the data described above under their own privacy policies.
 
-## Cookies
+## Permissions
 
-Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory.
-
-This Service does not use these “cookies” explicitly. However, the app may use third-party code and libraries that use “cookies” to collect information and improve their services. You have the option to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.
-
-## Service Providers
-
-I may employ third-party companies and individuals due to the following reasons:
-
-*   To facilitate our Service;
-*   To provide the Service on our behalf;
-*   To perform Service-related services; or
-*   To assist us in analyzing how our Service is used.
-
-I want to inform users of this Service that these third parties have access to their Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.
+The App requests the internet permission, to download the resume, and the network state permission, to know whether it is online and refresh the resume when the connection is back.
 
 ## Security
 
-I value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and I cannot guarantee its absolute security.
+I value your trust. The App does not store personal information, and it only talks to the services listed above. No method of transmission over the internet or of electronic storage is 100% secure, so I cannot guarantee absolute security.
 
 ## Links to Other Sites
 
-This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by me. Therefore, I strongly advise you to review the Privacy Policy of these websites. I have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+The App may link to other websites, such as my profiles or the Play Store. These sites are not operated by me, and their privacy policies apply once you visit them.
 
 ## Children’s Privacy
 
-These Services do not address anyone under the age of 13. I do not knowingly collect personally identifiable information from children under 13 years of age. In the case I discover that a child under 13 has provided me with personal information, I immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact me so that I will be able to do the necessary actions.
+The App does not knowingly collect personal information from anyone, including children under 13.
 
 ## Changes to This Privacy Policy
 
-I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.
+I may update this Privacy Policy from time to time. I will post any change on this page.
 
-This policy is effective as of 2023-09-02
+This policy is effective as of 2026-12-23.
 
 ## Contact Us
 
-If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at <a href="mailto:olivier.patry@gmail.com">olivier.patry@gmail.com</a>.
-
-This privacy policy page was created at [privacypolicytemplate.net](https://privacypolicytemplate.net) and modified/generated by [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/)
+If you have any questions or suggestions about this Privacy Policy, do not hesitate to contact me at <a href="mailto:olivier.patry@gmail.com">olivier.patry@gmail.com</a>.

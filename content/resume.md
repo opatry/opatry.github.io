@@ -5,26 +5,32 @@ layout: page
 
 # Olivier Patry
 
-Engineering Manager, Technical lead, Senior software engineer (Mobile/Android)
+Android Tech Lead & Engineering Manager
 {: .subtitle}
 
 ### Summary
-Engineering Manager & Technical lead with 16 years of experience, including 10 years leading mobile development teams. Proven track record in delivering high-quality software, and fostering team growth. Expertise in Android development, domain and business logic integration, and release management.
+Android Tech Lead and Engineering Manager with 17 years of experience, including 10 leading teams. Currently at BNP Paribas, directly leading 8 Android developers and driving AI adoption. Expertise in Android, clean architecture, release management and agentic engineering.
 
 ### Experience
 
-#### Android Techincal Leader @[BNP Paribas](https://mabanque.bnpparibas/)
+#### Tech Lead Android @[BNP Paribas](https://group.bnpparibas)
 
-March 2025 — Present
+2025 — Present
 {: .metadata}
 
-Technical lead of mobile squad development team (~10 people) to deliver high quality features for MesComptes and HelloBank! applications.
+Tech Lead on BNP Paribas' mobile banking apps (30 Android and 30 iOS developers), directly leading 8 Android developers.
+
+- Leading AI adoption within the team
+- Working with the design team to integrate AI into cross-team workflows
+- Sharing knowledge and tackling complex topics with the team, helping developers grow
+- Contributing to the design system
+- Kotlin Multiplatform proofs of concept
 
 ---
 
 #### Head of Mobile @[MyScript](https://www.myscript.com/)
 
-April 2018 — November 2024
+April 2018 — September 2024
 {: .metadata}
 
 Empowering development teams (10+ people) to achieve challenging roadmap execution for multiple mobile applications.
