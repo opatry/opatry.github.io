@@ -5,10 +5,12 @@ kind: page
 ---
 
 
-March 2025 — Present
+2025 — Present
 {: .metadata}
 
-**Mes Comptes** and **Hello Bank!** Android applications.
+**Mes Comptes** and **Hello Bank!** are the mobile banking apps of BNP Paribas. As Tech Lead Android, I lead the Android side of these apps, developed by 30 Android and 30 iOS developers, and I directly lead a team of 8 Android developers.
+
+My work covers the team and the product: helping developers grow by sharing knowledge and tackling complex topics together, contributing to the design system, driving AI adoption within the team and with the design team, and exploring Kotlin Multiplatform through proofs of concept.
 
 <%= project_card_illustration('bnpp') %>
 
