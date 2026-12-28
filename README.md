@@ -1,4 +1,4 @@
-[![Build, test and deploy Status](https://github.com/opatry/opatry.github.io/actions/workflows/build_test_deploy.yml/badge.svg)](https://github.com/opatry/opatry.github.io/actions/workflows/build_test_deploy.yml)
+[![Build, test and deploy Status](https://github.com/opatry/opatry.github.io/actions/workflows/build_test_deploy.yml/badge.svg?branch=main)](https://github.com/opatry/opatry.github.io/actions/workflows/build_test_deploy.yml?query=branch%3Amain)
 
 # Olivier Patry
 
