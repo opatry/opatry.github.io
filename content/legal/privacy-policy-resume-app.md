@@ -17,18 +17,11 @@ Once downloaded, the resume is kept on your device so that it can be read offlin
 
 ## Crash Reports
 
-Published versions of the App use Google Firebase Crashlytics to report crashes, so that I can fix them. A crash report may include the stack trace of the error, the App version, the device model, the Android version, and an identifier of the installation. It may also include the last usage events recorded before the crash, described below. Crashlytics is turned off in debug builds. Google's handling of this data is described in the [Firebase privacy and security documentation](https://firebase.google.com/support/privacy).
+Published versions of the App use Google Firebase Crashlytics to report crashes, so that I can fix them. A crash report may include the stack trace of the error, the App version, the device model, the Android version, and an identifier of the installation. It may also include the last usage events recorded before the crash, described below. Google's handling of this data is described in the [Firebase privacy and security documentation](https://firebase.google.com/support/privacy).
 
 <h2 id="usage-statistics">Usage Statistics</h2>
 
-Published versions of the App use Google Analytics for Firebase to help me understand which parts of the App are useful. The App has no setting to turn this off; uninstalling the App stops it. Usage statistics are turned off in debug builds.
-
-The App records:
-
-*   the screens you open, including which job or project of my resume you read;
-*   the kind of link you open (for example email, a social network or a website), but not its full address;
-*   whether the resume could be loaded and, if not, the type of error;
-*   the language you choose in the App.
+Published versions of the App use Google Analytics for Firebase to help me understand which parts of the App are useful.
 
 Google Analytics adds technical information: a random identifier of the installation, the App version, the device model, the Android version, the device language, an approximate location (such as the country or city), and when and for how long the App is used. The App does not collect the advertising identifier, and these statistics are not used for advertising.
 
