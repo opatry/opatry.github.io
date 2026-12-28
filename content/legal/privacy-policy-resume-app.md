@@ -65,7 +65,7 @@ The App is not directed at children, and I do not knowingly collect personal inf
 
 I may update this Privacy Policy from time to time. I will post any change on this page.
 
-This policy is effective as of YYYY-MM-DD.
+This policy is effective as of 2026-12-28.
 
 ## Contact Us
 
