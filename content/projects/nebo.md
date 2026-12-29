@@ -2,11 +2,11 @@
 title: MyScript Nebo
 layout: page
 kind: page
+type: :pro
+timeframe:
+  start: 2015-01-01
+  end: 2024-09-30
 ---
-
-
-January 2015 — September 2024
-{: .metadata}
 
 Lectures got you snoozin'? Nebo keeps your brain lit. Draw, highlight, organize - it's like studygram on steroids.
 

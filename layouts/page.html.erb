@@ -9,6 +9,9 @@
     </header>
 
     <section>
+<%- if item[:timeframe] -%>
+    <p class="metadata"><%= format_timeframe(item[:timeframe]) %></p>
+<%- end -%>
 <%= yield %>
     </section>
   </article>

@@ -2,11 +2,10 @@
 title: My bookshelf
 layout: page
 kind: page
+type: :personal
+timeframe:
+  start: 2024-05-01
 ---
-
-
-May 2024 — Present
-{: .metadata}
 
 **My bookshelf** is a personal project to manage and track my reading progress.
 

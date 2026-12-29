@@ -2,11 +2,10 @@
 title: H₂Go!
 layout: page
 kind: page
+type: :personal
+timeframe:
+  start: 2025-06-01
 ---
-
-
-June 2025 — Present
-{: .metadata}
 
 **H₂Go!** is a minimalist Android app for daily water tracking. Its philosophy is "tech for good": simplicity, positive reinforcement and ease of use. Adding a glass of water takes a single tap, from the app or from a home screen widget.
 

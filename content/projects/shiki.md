@@ -2,11 +2,10 @@
 title: Shiki
 layout: page
 kind: page
+type: :personal
+timeframe:
+  start: 2026-12-01
 ---
-
-
-December 2026 — Present
-{: .metadata}
 
 **Shiki** ("the four seasons" in Japanese) is a personal notebook to write, date and read haikus again, season after season. It is made of a [web app](https://shiki-haiku.web.app) and an Android companion app that share the same poems. The interface is in French only.
 

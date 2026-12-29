@@ -2,11 +2,11 @@
 title: "Olivier Patry: Resume & Lab"
 layout: page
 kind: page
+type: :personal
+timeframe:
+  start: 2018-01-01
+  year_only: true
 ---
-
-
-2018 — Present
-{: .metadata}
 
 **Resume & Lab** is my resume on digital paper, and my lab for modern Android development. Rather than describe how I build Android apps, the app lets you hold one: every screen is a sheet of paper on a desk, and sheets slide, turn and fall off as you browse. The resume itself is published on [JSON Resume](https://jsonresume.org), so the app always shows the latest version, and it stays readable offline once loaded.
 
