@@ -2,11 +2,12 @@
 title: BNP Paribas
 layout: page
 kind: page
+card_title: Mes Comptes / Hello Bank!
+type: :pro
+timeframe:
+  start: 2025-01-01
+  year_only: true
 ---
-
-
-2025 — Present
-{: .metadata}
 
 **Mes Comptes** and **Hello Bank!** are the mobile banking apps of BNP Paribas. As Tech Lead Android, I lead the Android side of these apps, developed by 30 Android and 30 iOS developers, and I directly lead a team of 8 Android developers.
 

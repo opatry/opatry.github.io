@@ -2,11 +2,10 @@
 title: Nafix
 layout: page
 kind: page
+type: :personal
+timeframe:
+  start: 2026-01-01
 ---
-
-
-January 2026 — Present
-{: .metadata}
 
 **Nafix** is the Android app of [Nafix.fr](https://www.nafix.fr), a site listing mountain biking, road cycling, gravel, walking and trail events in France.
 

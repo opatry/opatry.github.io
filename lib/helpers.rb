@@ -80,23 +80,71 @@ def svg_icon(item, size)
   "<span class=\"svg_icon\" style=\"width: #{size}px; height: #{size}px\">#{svg_markup(item)}</span>"
 end
 
-def project_card(slug, name, subtitle)
-  project_item = @items["/projects/#{slug}.*"]
-  project_illustration = @items["/static/assets/projects/#{slug}.*"]
+# project types, in display order
+PROJECT_TYPES = %i[pro personal].freeze
+
+def project_type_rank(project)
+  PROJECT_TYPES.index(project[:type]) ||
+    raise("#{project.identifier}: type must be one of #{PROJECT_TYPES.inspect}, got #{project[:type].inspect}")
+end
+
+# ongoing projects first (by type, then most recently started),
+# followed by ended ones (most recently ended)
+def projects
+  ended, ongoing = @items.find_all('/projects/*').partition { |project| project.fetch(:timeframe)[:end] }
+
+  ongoing.sort_by { |project| [project_type_rank(project), -project.fetch(:timeframe).fetch(:start).jd] } +
+    ended.sort_by { |project| -project.fetch(:timeframe).fetch(:end).jd }
+end
+
+# January 2015 — September 2024, or June 2025 — Present when there is no end date
+# `year_only` hides months: 2025 — Present
+def format_timeframe(timeframe)
+  date_format = timeframe[:year_only] ? '%Y' : '%B %Y'
+  start_date = timeframe.fetch(:start).strftime(date_format)
+  end_date = timeframe[:end]&.strftime(date_format) || 'Present'
+  "#{start_date} — #{end_date}"
+end
+
+def project_illustration(project)
+  slug = File.basename(project.identifier.without_ext)
+  @items["/static/assets/projects/#{slug}.*"]
+end
+
+# `card_title` allows a project to be listed under another name than its page title
+def project_name(project)
+  project[:card_title] || project[:title]
+end
+
+def project_card(project)
   %{
 <div class="project-card">
   <div class="project-card-content">
-    <a class="project-card-image" href="#{project_item.path}"><img src="#{project_illustration.path}" alt=""></a>
+    <a class="project-card-image" href="#{project.path}"><img src="#{project_illustration(project).path}" alt=""></a>
     <div class="project-card-info">
       <div class="project-card-info-wrap">
-        <h3 class="project-card-title">#{name}</h3>
+        <h3 class="project-card-title">#{project_name(project)}</h3>
       </div>
       <div class="project-card-info-wrap">
-        <div class="project-card-subtitle">#{subtitle}</div>
+        <div class="project-card-subtitle">#{format_timeframe(project.fetch(:timeframe))}</div>
       </div>
     </div>
   </div>
 </div>
+}
+end
+
+def project_list_item(project)
+  %{
+<li>
+  <a class="project-list-item" href="#{project.path}">
+    <span class="project-list-info">
+      <span class="project-list-title">#{project_name(project)}</span>
+      <span class="project-list-timeframe">#{format_timeframe(project.fetch(:timeframe))}</span>
+    </span>
+    <img class="project-list-thumbnail" src="#{project_illustration(project).path}" alt="">
+  </a>
+</li>
 }
 end
 
